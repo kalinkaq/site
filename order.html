@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Вкусные рецепты — Заказ</title>
+</head>
+<body>
+<nav>
+    <h3>
+    <a href='index.html'>  Главная </a> </li>
+    <a href='soup.html'>  Супы </a> </li>
+    <a href='salad.html'> Салаты </a> </li>
+    <a href="hotdish.html"> Горячее </a> </li>
+    <a href='dessert.html'>Десерты </a> </li>
+    <a href='order.html'>Заказ </a> </li>
+    <a href='passport.html'>Паспорт </a> </li>
+    <a href='task.html'>Алгоритмическая задача </a> </li>
+    <a href="https://ru.wikipedia.org/wiki/Кулинария" target="_blank"> Википедия </a> </li>
+    <a href="https://ru.wikipedia.org/wiki/Кулинария" target="_blank"><img src="https://ru.wikipedia.org/static/images/icons/wikipedia.png" height= "30px" /></a></li>
+    </h3>
+</nav>
+
+<main>
+  <h1 align="center">Заказ блюда</h1>
+  <p>Оставьте свои данные, и мы свяжемся с вами.</p>
+
+<form action="https://www.bing.com" method="post">
+  <p>
+    <label for="customer_name">Ваше имя</label><br>
+    <input type="text" id="customer_name" name="customer_name" value="Анна" required>
+  </p>
+
+  <p>
+    <label for="dish">Блюдо</label><br>
+    <input type="text" id="dish" name="dish" value="Тирамису">
+  </p>
+
+  <p>
+    <label for="portions">Количество порций</label><br>
+    <input type="number" id="portions" name="portions" value="2" min="1" max="20">
+  </p>
+
+  <p>
+    Способ получения:<br>
+    <label><input type="radio" name="delivery" value="pickup" checked> Самовывоз</label><br>
+    <label><input type="radio" name="delivery" value="courier"> Курьер</label>
+  </p>
+
+  <p>
+    Дополнительно:<br>
+    <label><input type="checkbox" name="extra_sauce" value="yes"> Соус</label><br>
+    <label><input type="checkbox" name="extra_bread" value="yes"> Хлеб</label><br>
+    <label><input type="checkbox" name="extra_cutlery" value="yes" checked> Приборы</label>
+  </p>
+
+<p>
+      <label for="phone">Мобильный телефон</label><br>
+      <input type="tel" id="phone" name="phone" placeholder="+7 900 000-00-00" required>
+    </p>
+
+    <p>
+      <label for="email">Электронная почта</label><br>
+      <input type="email" id="email" name="email" required>
+    </p>
+
+  <p>
+    <label for="order_date">Дата получения</label><br>
+    <input type="date" id="order_date" name="order_date" value="2026-10-25">
+  </p>
+
+  <p>
+    <label for="order_password">Пароль для просмотра заказа</label><br>
+    <input type="password" id="order_password" name="order_password" value="12345">
+  </p>
+
+  <input type="hidden" name="source" value="recipes_site">
+
+  <p>
+    <input type="submit" value="Отправить заказ">
+  </p>
+</form>
+</div>
+</main>
+</body>
+</html>

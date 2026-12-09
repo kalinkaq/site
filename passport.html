@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Вкусные рецепты — Паспорт</title>
+</head>
+<body>
+<nav>
+    <h3>
+    <a href='index.html'>  Главная </a> </li>
+    <a href='soup.html'>  Супы </a> </li>
+    <a href='salad.html'> Салаты </a> </li>
+    <a href="hotdish.html"> Горячее </a> </li>
+    <a href='dessert.html'>Десерты </a> </li>
+    <a href='order.html'>Заказ </a> </li>
+    <a href='passport.html'>Паспорт </a> </li>
+    <a href='task.html'>Алгоритмическая задача </a> </li>
+    <a href="https://ru.wikipedia.org/wiki/Кулинария" target="_blank"> Википедия </a> </li>
+    <a href="https://ru.wikipedia.org/wiki/Кулинария" target="_blank"><img src="https://ru.wikipedia.org/static/images/icons/wikipedia.png" height= "30px" /></a></li>
+    </h3>
+</nav>
+
+<main>
+ <h1>Данные владельца сайта</h1>
+
+  <p>Нажмите кнопку, и ФИО будут записаны латинскими символами.</p>
+
+  <button id="btnLat">Латиницей</button>
+  <button id="btnCyr">Вернуть кириллицу</button>
+
+  <div class="passport">
+    <h3>Паспорт</h3>
+    <p><b>Фамилия: </b><span id="surname">Субботина</span></p>
+    <p><b>Имя: </b><span id="name">Анна</span></p>
+    <p><b>Отчество: </b><span id="patronymic">Алексеевна</span></p>
+    <p><b>Год рождения: </b><span id="year">2007</span></p>
+  </div>
+</main>
+
+<div align="center">
+        <h2>Работа с DOM-деревом</h2>
+        <p> Перевод ФИО с помощью <code>document.getElementsByTagName()</code>:</p>
+        <img src="img/скриншот.png" width="800" alt="Скриншот консоли">
+    </div>
+
+<script src="passport.js"></script>
+</body>
+</html>
